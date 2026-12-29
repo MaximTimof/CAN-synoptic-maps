@@ -16,9 +16,9 @@ base_url <- "https://weather.gc.ca/data/analysis/"
 
 files_in <- c(
   "jac00_100.gif",
-  "951_100.gif",
-  "935_100.gif",
-  "941_100.gif"
+  "06.gif",
+  "12.gif",
+  "18.gif"
 )
 
 names_out <- c(
