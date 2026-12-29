@@ -15,17 +15,17 @@ cat("Start:", format(now_utc, "%Y-%m-%d %H:%M:%S"), "\n", file = log_file, appen
 base_url <- "https://weather.gc.ca/data/analysis/"
 
 files_in <- c(
-  "jac00_100.gif",
-  "06.gif",
-  "12.gif",
-  "18.gif"
+ "jac00_100.gif",
+  "951_100.gif",
+  "935_100.gif",
+  "941_100.gif"
 )
 
 names_out <- c(
   "Canada_SFC_jac00.gif",
-  "Canada_SFC_951.gif",
-  "Canada_SFC_935.gif",
-  "Canada_SFC_941.gif"
+  "Canada_SFC_06.gif",
+  "Canada_SFC_12.gif",
+  "Canada_SFC_18.gif"
 )
 
 downloaded <- 0
